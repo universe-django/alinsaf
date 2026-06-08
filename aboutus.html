@@ -1,0 +1,833 @@
+<!DOCTYPE html>
+<html lang="bn">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>আমাদের সম্পর্কে | Al Insaf Insurtech Co. Ltd.</title>
+
+    <!-- Bangla Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="shortcut icon" href="images/favicon.png" type="image/x-icon">
+
+    <style>
+        body {
+            font-family: 'Hind Siliguri', sans-serif;
+        }
+
+        .hero-bg {
+            background:
+                linear-gradient(rgba(7, 19, 45, .75),
+                    rgba(7, 19, 45, .75)),
+                url("images/about-banner.jpg");
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+
+<body class="bg-white text-slate-700">
+
+    <!-- NAVBAR -->
+    <nav class="bg-white sticky top-0 z-50 shadow-sm border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+            <div class="flex items-center justify-between h-20">
+
+                <!-- Logo -->
+                <a href="/index.html" class="flex items-center gap-3">
+
+                    <!-- Replace with your logo -->
+                    <img src="images/logo.png" alt="Al Insaf" class="h-16 w-auto">
+
+                </a>
+
+                <!-- Desktop Menu -->
+                <div class="hidden lg:flex items-center gap-8">
+
+                    <a href="index.html"
+                        class="relative font-medium text-slate-700 hover:text-green-600 transition duration-300 after:absolute after:left-0 after:-bottom-1 after:w-0 after:h-[2px] after:bg-green-600 hover:after:w-full after:transition-all">
+                        হোম
+                    </a>
+
+                    <a href="aboutus.html"
+                        class="relative font-medium text-slate-700 hover:text-green-600 transition duration-300 after:absolute after:left-0 after:-bottom-1 after:w-0 after:h-[2px] after:bg-green-600 hover:after:w-full after:transition-all">
+                        আমাদের সম্পর্কে
+                    </a>
+
+                    <!-- Services Dropdown -->
+                    <div class="relative group">
+
+                        <button
+                            class="flex items-center gap-1 font-medium text-slate-700 hover:text-green-600 transition duration-300">
+
+                            সেবাসমূহ
+
+                            <svg class="w-4 h-4 group-hover:rotate-180 transition" fill="none" stroke="currentColor"
+                                viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M19 9l-7 7-7-7" />
+                            </svg>
+
+                        </button>
+
+                        <!-- Dropdown -->
+                        <div
+                            class="absolute left-0 mt-4 w-72 bg-white rounded-xl shadow-xl border opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300">
+
+                            <div class="p-2">
+
+                                <a href="#"
+                                    class="block px-4 py-3 rounded-lg hover:bg-green-50 hover:text-green-600 transition">
+                                    ট্রাভেল ইনস্যুরেন্স
+                                </a>
+
+                                <a href="#"
+                                    class="block px-4 py-3 rounded-lg hover:bg-green-50 hover:text-green-600 transition">
+                                    মেডিকেল ইনস্যুরেন্স
+                                </a>
+
+                                <a href="#"
+                                    class="block px-4 py-3 rounded-lg hover:bg-green-50 hover:text-green-600 transition">
+                                    এয়ারপোর্ট সহায়তা
+                                </a>
+
+                                <a href="#"
+                                    class="block px-4 py-3 rounded-lg hover:bg-green-50 hover:text-green-600 transition">
+                                    অ্যাম্বুলেন্স সেবা
+                                </a>
+
+                                <a href="#"
+                                    class="block px-4 py-3 rounded-lg hover:bg-green-50 hover:text-green-600 transition">
+                                    মৃতদেহ দেশে প্রত্যাবর্তন
+                                </a>
+
+                                <a href="#"
+                                    class="block px-4 py-3 rounded-lg hover:bg-green-50 hover:text-green-600 transition">
+                                    ক্ষতিপূরণ সহায়তা
+                                </a>
+
+                                <a href="#"
+                                    class="block px-4 py-3 rounded-lg hover:bg-green-50 hover:text-green-600 transition">
+                                    পরিবার সহায়তা সেবা
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <a href="board.html"
+                        class="relative font-medium text-slate-700 hover:text-green-600 transition duration-300 after:absolute after:left-0 after:-bottom-1 after:w-0 after:h-[2px] after:bg-green-600 hover:after:w-full after:transition-all">
+                        ট্রাস্টি বোর্ড
+                    </a>
+
+                    <a href="#"
+                        class="relative font-medium text-slate-700 hover:text-green-600 transition duration-300 after:absolute after:left-0 after:-bottom-1 after:w-0 after:h-[2px] after:bg-green-600 hover:after:w-full after:transition-all">
+                        কল্যাণমূলক কার্যক্রম
+                    </a>
+
+                    <a href="contact.html"
+                        class="relative font-medium text-slate-700 hover:text-green-600 transition duration-300 after:absolute after:left-0 after:-bottom-1 after:w-0 after:h-[2px] after:bg-green-600 hover:after:w-full after:transition-all">
+                        যোগাযোগ
+                    </a>
+
+                    <!-- CTA -->
+                    <a href="#"
+                        class="bg-green-600 hover:bg-green-700 text-white px-5 py-3 rounded-lg font-semibold transition">
+                        জরুরি সহায়তা
+                    </a>
+
+                </div>
+
+                <!-- Mobile Button -->
+                <button id="menuBtn" class="lg:hidden p-2 rounded-lg hover:bg-gray-100">
+
+                    <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M4 6h16M4 12h16M4 18h16" />
+
+                    </svg>
+
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- MOBILE MENU -->
+
+        <div id="mobileMenu" class="hidden lg:hidden bg-white border-t">
+
+            <div class="px-4 py-4 space-y-2">
+
+                <a href="index.html" class="block py-3 font-medium">
+                    হোম
+                </a>
+
+                <a href="aboutus.html" class="block py-3 font-medium">
+                    আমাদের সম্পর্কে
+                </a>
+
+                <!-- Mobile Services -->
+
+                <div>
+
+                    <button id="serviceBtn" class="w-full flex justify-between items-center py-3 font-medium">
+
+                        <span>সেবাসমূহ</span>
+
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+
+                        </svg>
+
+                    </button>
+
+                    <div id="serviceMenu" class="hidden pl-4 border-l ml-2">
+
+                        <a href="#" class="block py-2">
+                            ট্রাভেল ইনস্যুরেন্স
+                        </a>
+
+                        <a href="#" class="block py-2">
+                            মেডিকেল ইনস্যুরেন্স
+                        </a>
+
+                        <a href="#" class="block py-2">
+                            এয়ারপোর্ট সহায়তা
+                        </a>
+
+                        <a href="#" class="block py-2">
+                            অ্যাম্বুলেন্স সেবা
+                        </a>
+
+                        <a href="#" class="block py-2">
+                            মৃতদেহ দেশে প্রত্যাবর্তন
+                        </a>
+
+                        <a href="#" class="block py-2">
+                            ক্ষতিপূরণ সহায়তা
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <a href="board.html" class="block py-3 font-medium">
+                    ট্রাস্টি বোর্ড
+                </a>
+
+                <a href="#" class="block py-3 font-medium">
+                    কল্যাণমূলক কার্যক্রম
+                </a>
+
+                <a href="contact.html" class="block py-3 font-medium">
+                    যোগাযোগ
+                </a>
+
+                <a href="#" class="block text-center bg-green-600 text-white py-3 rounded-lg mt-4">
+                    জরুরি সহায়তা
+                </a>
+
+            </div>
+
+        </div>
+    </nav>
+
+    <script>
+        const menuBtn = document.getElementById('menuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        const serviceBtn = document.getElementById('serviceBtn');
+        const serviceMenu = document.getElementById('serviceMenu');
+
+        serviceBtn.addEventListener('click', () => {
+            serviceMenu.classList.toggle('hidden');
+        });
+    </script>
+
+
+
+    <!-- ========================= -->
+    <!-- HERO SECTION -->
+    <!-- ========================= -->
+
+    <section class="hero-bg text-white">
+
+        <div class="max-w-7xl mx-auto px-4 py-32">
+
+            <div class="max-w-3xl">
+
+                <span class="inline-flex px-4 py-2 rounded-full bg-white/10 backdrop-blur">
+                    আমাদের সম্পর্কে
+                </span>
+
+                <h1 class="text-5xl lg:text-7xl font-bold mt-8 leading-tight">
+                    প্রবাসীদের কল্যাণে
+                    নিবেদিত একটি
+                    মানবিক প্রতিষ্ঠান
+                </h1>
+
+                <p class="mt-8 text-xl text-slate-200 leading-relaxed">
+                    বীমা সহায়তা, চিকিৎসা সমন্বয়,
+                    মৃতদেহ দেশে প্রত্যাবর্তন এবং
+                    প্রবাসীদের কল্যাণে আমরা কাজ করি।
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ========================= -->
+    <!-- COMPANY INTRO -->
+    <!-- ========================= -->
+
+    <section class="py-24">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <div>
+                    <img src="images/about.png" class="rounded-3xl shadow-xl w-full">
+                </div>
+                <div>
+                    <span class="text-green-600 font-semibold">
+                        আমরা কারা
+                    </span>
+
+                    <h2 class="text-4xl font-bold mt-4 mb-6 text-slate-900">
+                        Al Insaf Insurtech Co. Ltd.
+                    </h2>
+
+                    <p class="leading-8 mb-5">
+                        Al Insaf Insurtech Co. Ltd.
+                        একটি মানবিক ও সেবামূলক প্রতিষ্ঠান
+                        যা বিশ্বের বিভিন্ন দেশে অবস্থানরত
+                        বাংলাদেশি প্রবাসীদের সহায়তায় কাজ করে।
+                    </p>
+
+                    <p class="leading-8 mb-5">
+                        আমরা প্রবাসীদের বীমা সংক্রান্ত তথ্য,
+                        বীমা দাবি নিষ্পত্তি, চিকিৎসা সহায়তা,
+                        হাসপাতালের সাথে সমন্বয় এবং
+                        পরিবারের পাশে দাঁড়ানোর মতো
+                        গুরুত্বপূর্ণ সেবা প্রদান করি।
+                    </p>
+
+                    <p class="leading-8">
+                        বিদেশে দুর্ঘটনা বা মৃত্যুর মতো
+                        কঠিন পরিস্থিতিতে মরদেহ দেশে ফিরিয়ে আনা
+                        এবং পরিবারের কাছে পৌঁছে দেওয়ার
+                        মতো মানবিক কার্যক্রমও আমরা পরিচালনা করি।
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ========================= -->
+    <!-- MISSION & VISION -->
+    <!-- ========================= -->
+
+    <section class="py-24 bg-slate-50">
+
+        <div class="max-w-7xl mx-auto px-4">
+
+            <div class="grid md:grid-cols-2 gap-8">
+
+                <div class="bg-white p-10 rounded-3xl shadow-sm">
+
+                    <div class="text-5xl mb-6">🎯</div>
+
+                    <h3 class="text-3xl font-bold mb-4">
+                        আমাদের মিশন
+                    </h3>
+
+                    <p class="leading-8">
+                        প্রবাসী ও তাদের পরিবারের জন্য
+                        নির্ভরযোগ্য, দ্রুত এবং মানবিক
+                        সহায়তা নিশ্চিত করা।
+                    </p>
+
+                </div>
+
+                <div class="bg-white p-10 rounded-3xl shadow-sm">
+
+                    <div class="text-5xl mb-6">🌍</div>
+
+                    <h3 class="text-3xl font-bold mb-4">
+                        আমাদের ভিশন
+                    </h3>
+
+                    <p class="leading-8">
+                        বিশ্বের যেকোনো প্রান্তে থাকা
+                        বাংলাদেশি প্রবাসীদের জন্য
+                        সবচেয়ে বিশ্বস্ত সহায়ক প্রতিষ্ঠান হওয়া।
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ========================= -->
+    <!-- CORE VALUES -->
+    <!-- ========================= -->
+
+    <section class="py-24">
+
+        <div class="max-w-7xl mx-auto px-4">
+
+            <div class="text-center mb-16">
+
+                <h2 class="text-5xl font-bold text-slate-900">
+                    আমাদের মূল্যবোধ
+                </h2>
+
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+
+                <div class="bg-slate-50 rounded-3xl p-8 text-center">
+                    <h3 class="font-bold text-xl mb-3">
+                        মানবিকতা
+                    </h3>
+                    <p>মানুষের পাশে দাঁড়ানোই আমাদের মূল শক্তি।</p>
+                </div>
+
+                <div class="bg-slate-50 rounded-3xl p-8 text-center">
+                    <h3 class="font-bold text-xl mb-3">
+                        স্বচ্ছতা
+                    </h3>
+                    <p>সকল সেবায় জবাবদিহিতা বজায় রাখা।</p>
+                </div>
+
+                <div class="bg-slate-50 rounded-3xl p-8 text-center">
+                    <h3 class="font-bold text-xl mb-3">
+                        বিশ্বাস
+                    </h3>
+                    <p>পরিবারের আস্থা অর্জন করা।</p>
+                </div>
+
+                <div class="bg-slate-50 rounded-3xl p-8 text-center">
+                    <h3 class="font-bold text-xl mb-3">
+                        দায়বদ্ধতা
+                    </h3>
+                    <p>প্রতিটি কাজে আন্তরিক অংশগ্রহণ।</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ========================= -->
+    <!-- IMPACT SECTION -->
+    <!-- ========================= -->
+
+    <!-- <section class="py-24 bg-blue-950 text-white">
+
+        <div class="max-w-7xl mx-auto px-4">
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-10 text-center">
+
+                <div>
+                    <h3 class="text-5xl font-bold text-green-400">
+                        ৫০০০+
+                    </h3>
+                    <p class="mt-4">সেবা গ্রহীতা</p>
+                </div>
+
+                <div>
+                    <h3 class="text-5xl font-bold text-green-400">
+                        ১০০০+
+                    </h3>
+                    <p class="mt-4">বীমা দাবি সহায়তা</p>
+                </div>
+
+                <div>
+                    <h3 class="text-5xl font-bold text-green-400">
+                        ২৫+
+                    </h3>
+                    <p class="mt-4">দেশে নেটওয়ার্ক</p>
+                </div>
+
+                <div>
+                    <h3 class="text-5xl font-bold text-green-400">
+                        ২৪/৭
+                    </h3>
+                    <p class="mt-4">জরুরি সহায়তা</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section> -->
+
+
+
+    <!-- ========================= -->
+    <!-- CHAIRMAN MESSAGE -->
+    <!-- ========================= -->
+
+    <section class="py-24">
+
+        <div class="max-w-4xl mx-auto px-4 text-center">
+
+            <!-- <img src="images/chairman.jpg" class="w-36 h-36 rounded-full mx-auto object-cover mb-8"> -->
+
+            <h2 class="text-4xl font-bold text-slate-900 mb-8">
+                চেয়ারম্যানের বার্তা
+            </h2>
+
+            <p class="leading-9 text-lg">
+                "প্রবাসীরা আমাদের অর্থনীতির অন্যতম
+                চালিকাশক্তি। তাদের এবং তাদের পরিবারের
+                পাশে থাকা আমাদের সামাজিক দায়িত্ব।
+                আমরা প্রতিটি সেবায় মানবিকতা,
+                স্বচ্ছতা এবং আন্তরিকতা বজায় রাখতে
+                প্রতিশ্রুতিবদ্ধ।"
+            </p>
+
+            <div class="mt-10">
+
+                <h3 class="font-bold text-2xl">
+                    Mirza Mohammad Iqbal
+                </h3>
+
+                <p class="text-slate-500">
+                    Chairman, Al Insaf Insurtech Co. Ltd.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ========================= -->
+    <!-- CTA -->
+    <!-- ========================= -->
+
+    <section class="py-24 bg-gradient-to-r from-blue-900 to-green-700">
+
+        <div class="max-w-4xl mx-auto text-center px-4">
+
+            <h2 class="text-5xl font-bold text-white mb-6">
+                আমরা আছি আপনার পাশে
+            </h2>
+
+            <p class="text-xl text-white/90 mb-10">
+                যেকোনো প্রয়োজন বা জরুরি সহায়তার জন্য
+                আমাদের সাথে যোগাযোগ করুন।
+            </p>
+
+            <a href="#"
+                class="inline-flex px-10 py-4 rounded-xl bg-white text-blue-900 font-bold hover:scale-105 transition">
+
+                যোগাযোগ করুন
+
+            </a>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- FOOTER -->
+
+    <!-- FOOTER -->
+
+    <footer class="bg-slate-950 text-slate-300">
+
+        <!-- Main Footer -->
+
+        <div class="max-w-7xl mx-auto px-4 py-20">
+
+            <div class="grid lg:grid-cols-12 gap-10">
+
+                <!-- Company Info -->
+
+                <div class="lg:col-span-4">
+
+                    <!-- Logo -->
+                    <div class="flex items-center gap-3 mb-6">
+
+                        <img src="images/logo.png" alt="Al Insaf" class="h-14 w-auto">
+
+                        <div>
+                            <h3 class="text-white text-xl font-bold">
+                                Al Insaf
+                            </h3>
+
+                            <p class="text-sm text-slate-400">
+                                Insurtech Co. Ltd.
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <p class="leading-8 text-slate-400">
+                        প্রবাসী ও তাদের পরিবারের কল্যাণে নিবেদিত একটি প্রতিষ্ঠান।
+                        বীমা সহায়তা, চিকিৎসা সমন্বয়, মৃতদেহ দেশে প্রত্যাবর্তন,
+                        ক্ষতিপূরণ নিষ্পত্তি এবং জরুরি সহায়তা প্রদানে আমরা
+                        প্রতিশ্রুতিবদ্ধ।
+                    </p>
+
+                    <!-- Social Links -->
+
+                    <!-- <div class="flex gap-4 mt-8">
+
+                        <a href="#"
+                            class="w-11 h-11 bg-slate-800 hover:bg-green-600 rounded-xl flex items-center justify-center transition">
+                            FB
+                        </a>
+
+                        <a href="#"
+                            class="w-11 h-11 bg-slate-800 hover:bg-green-600 rounded-xl flex items-center justify-center transition">
+                            IN
+                        </a>
+
+                        <a href="#"
+                            class="w-11 h-11 bg-slate-800 hover:bg-green-600 rounded-xl flex items-center justify-center transition">
+                            YT
+                        </a>
+
+                    </div> -->
+
+                </div>
+
+                <!-- Quick Links -->
+
+                <div class="lg:col-span-2">
+
+                    <h3 class="text-white font-bold text-lg mb-6">
+                        দ্রুত লিংক
+                    </h3>
+
+                    <ul class="space-y-4">
+
+                        <li>
+                            <a href="index.html" class="hover:text-green-400 transition">
+                                হোম
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="aboutus.html" class="hover:text-green-400 transition">
+                                আমাদের সম্পর্কে
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="board.html" class="hover:text-green-400 transition">
+                                ট্রাস্টি বোর্ড
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="welfare.html" class="hover:text-green-400 transition">
+                                কল্যাণমূলক কার্যক্রম
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="contact.html" class="hover:text-green-400 transition">
+                                যোগাযোগ
+                            </a>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+                <!-- Services -->
+
+                <div class="lg:col-span-3">
+
+                    <h3 class="text-white font-bold text-lg mb-6">
+                        আমাদের সেবাসমূহ
+                    </h3>
+
+                    <ul class="space-y-4">
+
+                        <li>✓ ট্রাভেল ইনস্যুরেন্স</li>
+
+                        <li>✓ মেডিকেল সহায়তা</li>
+
+                        <li>✓ অ্যাম্বুলেন্স সেবা</li>
+
+                        <li>✓ মৃতদেহ দেশে প্রত্যাবর্তন</li>
+
+                        <li>✓ বীমা দাবি নিষ্পত্তি</li>
+
+                        <li>✓ পরিবার সহায়তা সেবা</li>
+
+                    </ul>
+
+                </div>
+
+                <!-- Contact -->
+
+                <div class="lg:col-span-3">
+
+                    <h3 class="text-white font-bold text-lg mb-6">
+                        যোগাযোগ
+                    </h3>
+
+                    <div class="space-y-5">
+
+                        <div>
+                            <h4 class="text-green-400 text-sm mb-1">
+                                অফিস ঠিকানা
+                            </h4>
+
+                            <p class="text-slate-400">
+                                305, T&T Colony,<br>
+                                Motijheel, Dhaka-1000
+                            </p>
+                        </div>
+
+                        <div>
+                            <h4 class="text-green-400 text-sm mb-1">
+                                চেয়ারম্যান
+                            </h4>
+
+                            <p>+8801718864038</p>
+                        </div>
+
+                        <div>
+                            <h4 class="text-green-400 text-sm mb-1">
+                                Deputy Managing Director
+                            </h4>
+
+                            <p>+8801607027291</p>
+                        </div>
+
+                        <div>
+                            <h4 class="text-green-400 text-sm mb-1">
+                                CEO
+                            </h4>
+
+                            <p>+8801767442551</p>
+                        </div>
+
+                        <div>
+                            <h4 class="text-green-400 text-sm mb-1">
+                                Email
+                            </h4>
+
+                            <p>
+                                alinsafinsurtech@gmail.com
+                            </p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Emergency Section -->
+
+        <!-- <div class="border-t border-slate-800">
+
+            <div class="max-w-7xl mx-auto px-4 py-8">
+
+                <div class="flex flex-col lg:flex-row items-center justify-between gap-6">
+
+                    <div>
+
+                        <h3 class="text-white text-xl font-bold">
+                            ২৪/৭ জরুরি সহায়তা
+                        </h3>
+
+                        <p class="text-slate-400">
+                            জরুরি পরিস্থিতিতে আমাদের সাথে যোগাযোগ করুন
+                        </p>
+
+                    </div>
+
+                    <a href="tel:+8801718864038"
+                        class="bg-green-600 hover:bg-green-700 px-8 py-4 rounded-xl text-white font-semibold transition">
+
+                        জরুরি হটলাইন
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div> -->
+
+        <!-- Bottom Bar -->
+
+        <div class="border-t border-slate-800">
+
+            <div class="max-w-7xl mx-auto px-4 py-6">
+
+                <div class="flex flex-col md:flex-row justify-between items-center gap-4">
+
+                    <p class="text-sm text-slate-500 text-center md:text-left">
+                        © 2026 Al Insaf Insurtech Co. Ltd. সকল স্বত্ব সংরক্ষিত। কারিগরি সহায়তায় <a
+                            href="https://universe.co" class="text-green-400 hover:underline">Universe Soft Tech</a>
+                    </p>
+
+                    <div class="flex gap-6 text-sm">
+
+                        <a href="#" class="hover:text-green-400 transition">
+                            Privacy Policy
+                        </a>
+
+                        <a href="#" class="hover:text-green-400 transition">
+                            Terms & Conditions
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>

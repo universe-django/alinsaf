@@ -1,0 +1,1448 @@
+<!DOCTYPE html>
+<html lang="bn">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Al Insaf Insurtech Co. Ltd.</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="shortcut icon" href="images/favicon.png" type="image/x-icon">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Hind Siliguri', sans-serif;
+        }
+    </style>
+</head>
+
+<body class="bg-slate-50">
+
+    <!-- NAVBAR -->
+    <nav class="bg-white sticky top-0 z-50 shadow-sm border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+            <div class="flex items-center justify-between h-20">
+
+                <!-- Logo -->
+                <a href="/index.html" class="flex items-center gap-3">
+
+                    <!-- Replace with your logo -->
+                    <img src="images/logo.png" alt="Al Insaf" class="h-16 w-auto">
+
+                </a>
+
+                <!-- Desktop Menu -->
+                <div class="hidden lg:flex items-center gap-8">
+
+                    <a href="index.html"
+                        class="relative font-medium text-slate-700 hover:text-green-600 transition duration-300 after:absolute after:left-0 after:-bottom-1 after:w-0 after:h-[2px] after:bg-green-600 hover:after:w-full after:transition-all">
+                        হোম
+                    </a>
+
+                    <a href="aboutus.html"
+                        class="relative font-medium text-slate-700 hover:text-green-600 transition duration-300 after:absolute after:left-0 after:-bottom-1 after:w-0 after:h-[2px] after:bg-green-600 hover:after:w-full after:transition-all">
+                        আমাদের সম্পর্কে
+                    </a>
+
+                    <!-- Services Dropdown -->
+                    <div class="relative group">
+
+                        <button
+                            class="flex items-center gap-1 font-medium text-slate-700 hover:text-green-600 transition duration-300">
+
+                            সেবাসমূহ
+
+                            <svg class="w-4 h-4 group-hover:rotate-180 transition" fill="none" stroke="currentColor"
+                                viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M19 9l-7 7-7-7" />
+                            </svg>
+
+                        </button>
+
+                        <!-- Dropdown -->
+                        <div
+                            class="absolute left-0 mt-4 w-72 bg-white rounded-xl shadow-xl border opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300">
+
+                            <div class="p-2">
+
+                                <a href="#"
+                                    class="block px-4 py-3 rounded-lg hover:bg-green-50 hover:text-green-600 transition">
+                                    ট্রাভেল ইনস্যুরেন্স
+                                </a>
+
+                                <a href="#"
+                                    class="block px-4 py-3 rounded-lg hover:bg-green-50 hover:text-green-600 transition">
+                                    মেডিকেল ইনস্যুরেন্স
+                                </a>
+
+                                <a href="#"
+                                    class="block px-4 py-3 rounded-lg hover:bg-green-50 hover:text-green-600 transition">
+                                    এয়ারপোর্ট সহায়তা
+                                </a>
+
+                                <a href="#"
+                                    class="block px-4 py-3 rounded-lg hover:bg-green-50 hover:text-green-600 transition">
+                                    অ্যাম্বুলেন্স সেবা
+                                </a>
+
+                                <a href="#"
+                                    class="block px-4 py-3 rounded-lg hover:bg-green-50 hover:text-green-600 transition">
+                                    মৃতদেহ দেশে প্রত্যাবর্তন
+                                </a>
+
+                                <a href="#"
+                                    class="block px-4 py-3 rounded-lg hover:bg-green-50 hover:text-green-600 transition">
+                                    ক্ষতিপূরণ সহায়তা
+                                </a>
+
+                                <a href="#"
+                                    class="block px-4 py-3 rounded-lg hover:bg-green-50 hover:text-green-600 transition">
+                                    পরিবার সহায়তা সেবা
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <a href="board.html"
+                        class="relative font-medium text-slate-700 hover:text-green-600 transition duration-300 after:absolute after:left-0 after:-bottom-1 after:w-0 after:h-[2px] after:bg-green-600 hover:after:w-full after:transition-all">
+                        ট্রাস্টি বোর্ড
+                    </a>
+
+                    <a href="#"
+                        class="relative font-medium text-slate-700 hover:text-green-600 transition duration-300 after:absolute after:left-0 after:-bottom-1 after:w-0 after:h-[2px] after:bg-green-600 hover:after:w-full after:transition-all">
+                        কল্যাণমূলক কার্যক্রম
+                    </a>
+
+                    <a href="contact.html"
+                        class="relative font-medium text-slate-700 hover:text-green-600 transition duration-300 after:absolute after:left-0 after:-bottom-1 after:w-0 after:h-[2px] after:bg-green-600 hover:after:w-full after:transition-all">
+                        যোগাযোগ
+                    </a>
+
+                    <!-- CTA -->
+                    <a href="#"
+                        class="bg-green-600 hover:bg-green-700 text-white px-5 py-3 rounded-lg font-semibold transition">
+                        জরুরি সহায়তা
+                    </a>
+
+                </div>
+
+                <!-- Mobile Button -->
+                <button id="menuBtn" class="lg:hidden p-2 rounded-lg hover:bg-gray-100">
+
+                    <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M4 6h16M4 12h16M4 18h16" />
+
+                    </svg>
+
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- MOBILE MENU -->
+
+        <div id="mobileMenu" class="hidden lg:hidden bg-white border-t">
+
+            <div class="px-4 py-4 space-y-2">
+
+                <a href="index.html" class="block py-3 font-medium">
+                    হোম
+                </a>
+
+                <a href="aboutus.html" class="block py-3 font-medium">
+                    আমাদের সম্পর্কে
+                </a>
+
+                <!-- Mobile Services -->
+
+                <div>
+
+                    <button id="serviceBtn" class="w-full flex justify-between items-center py-3 font-medium">
+
+                        <span>সেবাসমূহ</span>
+
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+
+                        </svg>
+
+                    </button>
+
+                    <div id="serviceMenu" class="hidden pl-4 border-l ml-2">
+
+                        <a href="#" class="block py-2">
+                            ট্রাভেল ইনস্যুরেন্স
+                        </a>
+
+                        <a href="#" class="block py-2">
+                            মেডিকেল ইনস্যুরেন্স
+                        </a>
+
+                        <a href="#" class="block py-2">
+                            এয়ারপোর্ট সহায়তা
+                        </a>
+
+                        <a href="#" class="block py-2">
+                            অ্যাম্বুলেন্স সেবা
+                        </a>
+
+                        <a href="#" class="block py-2">
+                            মৃতদেহ দেশে প্রত্যাবর্তন
+                        </a>
+
+                        <a href="#" class="block py-2">
+                            ক্ষতিপূরণ সহায়তা
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <a href="board.html" class="block py-3 font-medium">
+                    ট্রাস্টি বোর্ড
+                </a>
+
+                <a href="#" class="block py-3 font-medium">
+                    কল্যাণমূলক কার্যক্রম
+                </a>
+
+                <a href="contact.html" class="block py-3 font-medium">
+                    যোগাযোগ
+                </a>
+
+                <a href="#" class="block text-center bg-green-600 text-white py-3 rounded-lg mt-4">
+                    জরুরি সহায়তা
+                </a>
+
+            </div>
+
+        </div>
+    </nav>
+
+    <script>
+        const menuBtn = document.getElementById('menuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        const serviceBtn = document.getElementById('serviceBtn');
+        const serviceMenu = document.getElementById('serviceMenu');
+
+        serviceBtn.addEventListener('click', () => {
+            serviceMenu.classList.toggle('hidden');
+        });
+    </script>
+
+    <!-- slidder carousel section -->
+    <section class="relative h-[90vh] overflow-hidden">
+
+        <!-- Slides -->
+        <div id="slider" class="h-full relative">
+
+            <!-- Slide 1 -->
+            <div class="slide absolute inset-0 bg-cover bg-center transition-opacity duration-1000"
+                style="background-image:url('images/airport.png')">
+
+                <div class="absolute inset-0 bg-black/60"></div>
+
+                <div class="relative z-10 flex items-center h-full">
+                    <div class="max-w-7xl mx-auto px-6 text-white">
+
+                        <span class="bg-green-600 px-4 py-2 rounded-full text-sm">
+                            আন্তর্জাতিক সহায়তা সেবা
+                        </span>
+
+                        <h1 class="text-5xl lg:text-7xl font-bold mt-6 leading-tight">
+                            প্রবাস জীবনের প্রতিটি
+                            মুহূর্তে আপনার পাশে
+                        </h1>
+
+                        <p class="mt-6 max-w-2xl text-xl text-gray-200">
+                            এয়ারপোর্ট সহায়তা, ট্রাভেল ইনস্যুরেন্স,
+                            মেডিকেল সাপোর্ট ও জরুরি সেবায়
+                            বিশ্বস্ত সহযোগী।
+                        </p>
+
+                        <div class="flex gap-4 mt-10">
+                            <a href="#" class="bg-green-600 hover:bg-green-700 px-8 py-4 rounded-lg font-semibold">
+                                সেবাসমূহ দেখুন
+                            </a>
+
+                            <a href="#" class="border border-white px-8 py-4 rounded-lg">
+                                যোগাযোগ করুন
+                            </a>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="slide absolute inset-0 bg-cover bg-center opacity-0 transition-opacity duration-1000"
+                style="background-image:url('images/ambulance.png')">
+
+                <div class="absolute inset-0 bg-black/60"></div>
+
+                <div class="relative z-10 flex items-center h-full">
+                    <div class="max-w-7xl mx-auto px-6 text-white">
+
+                        <h1 class="text-5xl lg:text-7xl font-bold">
+                            জরুরি মেডিকেল
+                            সহায়তা ও অ্যাম্বুলেন্স
+                        </h1>
+
+                        <p class="mt-6 max-w-2xl text-xl text-gray-200">
+                            ২৪/৭ জরুরি সেবার মাধ্যমে
+                            দ্রুততম চিকিৎসা সহায়তা।
+                        </p>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="slide absolute inset-0 bg-cover bg-center opacity-0 transition-opacity duration-1000"
+                style="background-image:url('images/hospital.png')">
+
+                <div class="absolute inset-0 bg-black/60"></div>
+
+                <div class="relative z-10 flex items-center h-full">
+                    <div class="max-w-7xl mx-auto px-6 text-white">
+
+                        <h1 class="text-5xl lg:text-7xl font-bold">
+                            বিশ্বমানের হাসপাতালের
+                            সাথে সমন্বয়
+                        </h1>
+
+                        <p class="mt-6 max-w-2xl text-xl text-gray-200">
+                            আন্তর্জাতিক হাসপাতাল,
+                            চিকিৎসক ও মেডিকেল প্রতিষ্ঠানের
+                            সাথে সরাসরি যোগাযোগ।
+                        </p>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 4 -->
+            <div class="slide absolute inset-0 bg-cover bg-center opacity-0 transition-opacity duration-1000"
+                style="background-image:url('images/family_support.png')">
+
+                <div class="absolute inset-0 bg-black/60"></div>
+
+                <div class="relative z-10 flex items-center h-full">
+                    <div class="max-w-7xl mx-auto px-6 text-white">
+
+                        <h1 class="text-5xl lg:text-7xl font-bold">
+                            পরিবারের নিরাপত্তা
+                            ও বীমা সুবিধা
+                        </h1>
+
+                        <p class="mt-6 max-w-2xl text-xl text-gray-200">
+                            স্ত্রী, সন্তান ও পরিবারের জন্য
+                            ক্ষতিপূরণ ও বীমা সহায়তা।
+                        </p>
+
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Statistics Card -->
+
+        <div class="hidden lg:block absolute bottom-10 right-10 z-20">
+
+            <div class="bg-white/95 backdrop-blur-lg rounded-2xl p-8 shadow-2xl">
+
+                <div class="grid grid-cols-2 gap-8">
+
+                    <div>
+                        <h3 class="text-3xl font-bold text-blue-900">
+                            ৫০০০+
+                        </h3>
+                        <p class="text-gray-600">
+                            সেবা গ্রহীতা
+                        </p>
+                    </div>
+
+                    <div>
+                        <h3 class="text-3xl font-bold text-green-600">
+                            ১০০০+
+                        </h3>
+                        <p class="text-gray-600">
+                            বীমা সহায়তা
+                        </p>
+                    </div>
+
+                    <div>
+                        <h3 class="text-3xl font-bold text-blue-900">
+                            ২৫+
+                        </h3>
+                        <p class="text-gray-600">
+                            দেশের নেটওয়ার্ক
+                        </p>
+                    </div>
+
+                    <div>
+                        <h3 class="text-3xl font-bold text-green-600">
+                            ২৪/৭
+                        </h3>
+                        <p class="text-gray-600">
+                            জরুরি সাপোর্ট
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Dots -->
+
+        <div class="absolute bottom-8 left-1/2 -translate-x-1/2 z-20 flex gap-3">
+
+            <button class="dot w-3 h-3 rounded-full bg-white"></button>
+            <button class="dot w-3 h-3 rounded-full bg-white/50"></button>
+            <button class="dot w-3 h-3 rounded-full bg-white/50"></button>
+            <button class="dot w-3 h-3 rounded-full bg-white/50"></button>
+
+        </div>
+
+    </section>
+
+    <script>
+        const slides = document.querySelectorAll('.slide');
+        const dots = document.querySelectorAll('.dot');
+
+        let current = 0;
+
+        function showSlide(index) {
+
+            slides.forEach((slide, i) => {
+                slide.classList.toggle('opacity-100', i === index);
+                slide.classList.toggle('opacity-0', i !== index);
+
+                dots[i].classList.toggle('bg-white', i === index);
+                dots[i].classList.toggle('bg-white/50', i !== index);
+            });
+
+            current = index;
+        }
+
+        dots.forEach((dot, index) => {
+            dot.addEventListener('click', () => {
+                showSlide(index);
+            });
+        });
+
+        setInterval(() => {
+            let next = (current + 1) % slides.length;
+            showSlide(next);
+        }, 5000);
+    </script>
+
+    <!-- why choose us section -->
+    <section class="py-24 bg-slate-50">
+
+        <div class="max-w-7xl mx-auto px-4">
+            <!-- Heading -->
+            <div class="text-center mb-16">
+                <span class="inline-block px-4 py-2 rounded-full bg-green-100 text-green-700 font-medium">
+                    কেন আমাদের বেছে নিবেন
+                </span>
+
+                <h2 class="mt-6 text-4xl lg:text-5xl font-bold text-slate-800">
+                    প্রবাসী ও তাদের পরিবারের
+                    <span class="text-green-600">
+                        বিশ্বস্ত সহায়ক
+                    </span>
+                </h2>
+
+                <p class="max-w-3xl mx-auto mt-6 text-slate-600 text-lg">
+                    আন্তর্জাতিক অভিজ্ঞতা, মানবিক দায়বদ্ধতা এবং
+                    দ্রুত সেবার সমন্বয়ে আমরা কাজ করি
+                    প্রবাসী ও তাদের পরিবারের কল্যাণে।
+                </p>
+
+            </div>
+
+            <div class="grid lg:grid-cols-12 gap-8">
+
+                <!-- Featured Card -->
+
+                <div class="lg:col-span-5">
+
+                    <div
+                        class="h-full rounded-3xl bg-gradient-to-br from-blue-900 to-green-700 p-10 text-white shadow-xl">
+
+                        <h3 class="text-3xl font-bold mb-6">
+                            আমরা শুধু সেবা দিই না,
+                            পাশে থাকি
+                        </h3>
+
+                        <p class="text-lg text-white/90 leading-relaxed">
+                            বিদেশে চিকিৎসা, দুর্ঘটনা,
+                            বীমা দাবি, জরুরি সহায়তা
+                            কিংবা মৃতদেহ দেশে প্রত্যাবর্তনের মতো
+                            কঠিন পরিস্থিতিতে আমরা পরিবারগুলোর
+                            পাশে থেকে সম্পূর্ণ সহায়তা প্রদান করি।
+                        </p>
+
+                        <div class="grid grid-cols-2 gap-6 mt-12">
+
+                            <div>
+                                <h4 class="text-4xl font-bold">
+                                    ৫০০০+
+                                </h4>
+                                <p class="mt-2 text-white/80">
+                                    সেবা প্রাপ্ত পরিবার
+                                </p>
+                            </div>
+
+                            <div>
+                                <h4 class="text-4xl font-bold">
+                                    ২৪/৭
+                                </h4>
+                                <p class="mt-2 text-white/80">
+                                    জরুরি সাপোর্ট
+                                </p>
+                            </div>
+
+                            <div>
+                                <h4 class="text-4xl font-bold">
+                                    ২৫+
+                                </h4>
+                                <p class="mt-2 text-white/80">
+                                    দেশের নেটওয়ার্ক
+                                </p>
+                            </div>
+
+                            <div>
+                                <h4 class="text-4xl font-bold">
+                                    ১০০%
+                                </h4>
+                                <p class="mt-2 text-white/80">
+                                    মানবিক প্রতিশ্রুতি
+                                </p>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Right Cards -->
+
+                <div class="lg:col-span-7">
+
+                    <div class="grid md:grid-cols-2 gap-6">
+
+                        <!-- Card -->
+
+                        <div
+                            class="group bg-white rounded-3xl p-8 shadow-sm hover:shadow-xl transition duration-300 hover:-translate-y-2">
+
+                            <div class="w-16 h-16 rounded-2xl bg-green-100 flex items-center justify-center mb-6">
+
+                                <svg class="w-8 h-8 text-green-600" fill="none" stroke="currentColor"
+                                    viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M12 8v4l3 3" />
+                                </svg>
+
+                            </div>
+
+                            <h3 class="text-xl font-bold mb-3">
+                                ২৪/৭ জরুরি সহায়তা
+                            </h3>
+
+                            <p class="text-slate-600">
+                                যেকোনো সময় দ্রুত সহায়তা
+                                প্রদানের জন্য আমাদের টিম প্রস্তুত।
+                            </p>
+
+                        </div>
+
+                        <!-- Card -->
+
+                        <div
+                            class="group bg-white rounded-3xl p-8 shadow-sm hover:shadow-xl transition duration-300 hover:-translate-y-2">
+
+                            <div class="w-16 h-16 rounded-2xl bg-blue-100 flex items-center justify-center mb-6">
+
+                                <svg class="w-8 h-8 text-blue-700" fill="none" stroke="currentColor"
+                                    viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z" />
+                                </svg>
+
+                            </div>
+
+                            <h3 class="text-xl font-bold mb-3">
+                                আন্তর্জাতিক সমন্বয়
+                            </h3>
+
+                            <p class="text-slate-600">
+                                হাসপাতাল, দূতাবাস এবং
+                                সংশ্লিষ্ট কর্তৃপক্ষের সাথে সমন্বয়।
+                            </p>
+
+                        </div>
+
+                        <!-- Card -->
+
+                        <div
+                            class="group bg-white rounded-3xl p-8 shadow-sm hover:shadow-xl transition duration-300 hover:-translate-y-2">
+
+                            <div class="w-16 h-16 rounded-2xl bg-amber-100 flex items-center justify-center mb-6">
+
+                                <svg class="w-8 h-8 text-amber-600" fill="none" stroke="currentColor"
+                                    viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M9 14l2 2 4-4" />
+                                </svg>
+
+                            </div>
+
+                            <h3 class="text-xl font-bold mb-3">
+                                বীমা দাবি সহায়তা
+                            </h3>
+
+                            <p class="text-slate-600">
+                                ক্ষতিপূরণ ও বীমা অর্থ
+                                প্রাপ্তির পুরো প্রক্রিয়ায় সহযোগিতা।
+                            </p>
+
+                        </div>
+
+                        <!-- Card -->
+
+                        <div
+                            class="group bg-white rounded-3xl p-8 shadow-sm hover:shadow-xl transition duration-300 hover:-translate-y-2">
+
+                            <div class="w-16 h-16 rounded-2xl bg-red-100 flex items-center justify-center mb-6">
+
+                                <svg class="w-8 h-8 text-red-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M4 6h16M4 12h16M4 18h7" />
+                                </svg>
+
+                            </div>
+
+                            <h3 class="text-xl font-bold mb-3">
+                                পরিবার-কেন্দ্রিক সেবা
+                            </h3>
+
+                            <p class="text-slate-600">
+                                স্ত্রী, সন্তান এবং পরিবারের
+                                সদস্যদের পাশে থেকে সহায়তা।
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- our services section -->
+    <section class="py-24 bg-white">
+
+        <div class="max-w-7xl mx-auto px-4">
+
+            <!-- Section Header -->
+
+            <div class="text-center mb-16">
+
+                <span class="inline-flex items-center px-4 py-2 rounded-full bg-green-100 text-green-700 font-medium">
+                    আমাদের সেবাসমূহ
+                </span>
+
+                <h2 class="mt-6 text-4xl lg:text-5xl font-bold text-slate-800">
+                    প্রবাসীদের জন্য
+                    <span class="text-green-600">
+                        সমন্বিত সেবা
+                    </span>
+                </h2>
+
+                <p class="max-w-3xl mx-auto mt-5 text-lg text-slate-600">
+                    বিদেশে অবস্থানরত ব্যক্তি ও তাদের পরিবারের জন্য
+                    স্বাস্থ্য, বীমা, জরুরি সহায়তা এবং কল্যাণমূলক
+                    বিভিন্ন সেবা প্রদান করে থাকি।
+                </p>
+
+            </div>
+
+            <div class="grid lg:grid-cols-12 gap-8">
+
+                <!-- Featured Service -->
+
+                <div class="lg:col-span-5">
+
+                    <div
+                        class="relative overflow-hidden rounded-[32px] h-full bg-gradient-to-br from-blue-950 via-blue-900 to-green-700 p-10 text-white shadow-2xl">
+
+                        <div class="absolute top-0 right-0 w-64 h-64 bg-white/10 rounded-full blur-3xl"></div>
+
+                        <div class="relative z-10">
+
+                            <span class="inline-flex px-4 py-2 rounded-full bg-white/15 backdrop-blur">
+                                সর্বাধিক গুরুত্বপূর্ণ সেবা
+                            </span>
+
+                            <h3 class="mt-8 text-3xl lg:text-4xl font-bold leading-tight">
+                                মৃতদেহ দেশে প্রত্যাবর্তন ও পরিবার সহায়তা
+                            </h3>
+
+                            <p class="mt-6 text-white/90 leading-relaxed text-lg">
+                                বিদেশে দুর্ঘটনা বা অসুস্থতাজনিত মৃত্যুর ক্ষেত্রে
+                                হাসপাতাল, দূতাবাস, এয়ারলাইন্স এবং সংশ্লিষ্ট
+                                কর্তৃপক্ষের সাথে সমন্বয় করে মরদেহ দেশে ফিরিয়ে আনা,
+                                কাগজপত্র প্রস্তুত করা এবং পরিবারের পাশে থাকা।
+                            </p>
+
+                            <ul class="mt-8 space-y-3">
+
+                                <li class="flex items-center gap-3">
+                                    ✓ আন্তর্জাতিক সমন্বয়
+                                </li>
+
+                                <li class="flex items-center gap-3">
+                                    ✓ কাগজপত্র প্রস্তুতি
+                                </li>
+
+                                <li class="flex items-center gap-3">
+                                    ✓ জরুরি সহায়তা
+                                </li>
+
+                                <li class="flex items-center gap-3">
+                                    ✓ পরিবারকে সার্বিক সহযোগিতা
+                                </li>
+
+                            </ul>
+
+                            <button
+                                class="mt-10 bg-white text-blue-900 font-semibold px-6 py-3 rounded-xl hover:scale-105 transition">
+                                বিস্তারিত জানুন
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Services Grid -->
+
+                <div class="lg:col-span-7">
+
+                    <div class="grid md:grid-cols-2 gap-6">
+
+                        <!-- Service Card -->
+
+                        <div
+                            class="group bg-slate-50 border border-slate-100 rounded-3xl p-7 hover:border-green-500 hover:shadow-xl transition duration-300">
+
+                            <div class="w-16 h-16 rounded-2xl bg-green-100 flex items-center justify-center mb-5">
+                                🛡️
+                            </div>
+
+                            <h3 class="text-xl font-bold text-slate-800 mb-3">
+                                ট্রাভেল ইনস্যুরেন্স
+                            </h3>
+
+                            <p class="text-slate-600">
+                                বিদেশ ভ্রমণ ও কর্মসংস্থানের জন্য
+                                আর্থিক ও স্বাস্থ্যগত সুরক্ষা।
+                            </p>
+
+                        </div>
+
+                        <!-- Service Card -->
+
+                        <div
+                            class="group bg-slate-50 border border-slate-100 rounded-3xl p-7 hover:border-blue-500 hover:shadow-xl transition duration-300">
+
+                            <div class="w-16 h-16 rounded-2xl bg-blue-100 flex items-center justify-center mb-5">
+                                🏥
+                            </div>
+
+                            <h3 class="text-xl font-bold text-slate-800 mb-3">
+                                মেডিকেল সহায়তা
+                            </h3>
+
+                            <p class="text-slate-600">
+                                আন্তর্জাতিক হাসপাতাল ও চিকিৎসা
+                                প্রতিষ্ঠানের সাথে সমন্বয়।
+                            </p>
+
+                        </div>
+
+                        <!-- Service Card -->
+
+                        <div
+                            class="group bg-slate-50 border border-slate-100 rounded-3xl p-7 hover:border-red-500 hover:shadow-xl transition duration-300">
+
+                            <div class="w-16 h-16 rounded-2xl bg-red-100 flex items-center justify-center mb-5">
+                                🚑
+                            </div>
+
+                            <h3 class="text-xl font-bold text-slate-800 mb-3">
+                                অ্যাম্বুলেন্স সেবা
+                            </h3>
+
+                            <p class="text-slate-600">
+                                জরুরি রোগী পরিবহন এবং
+                                চিকিৎসা সহায়তা সমন্বয়।
+                            </p>
+
+                        </div>
+
+                        <!-- Service Card -->
+
+                        <div
+                            class="group bg-slate-50 border border-slate-100 rounded-3xl p-7 hover:border-amber-500 hover:shadow-xl transition duration-300">
+
+                            <div class="w-16 h-16 rounded-2xl bg-amber-100 flex items-center justify-center mb-5">
+                                ✈️
+                            </div>
+
+                            <h3 class="text-xl font-bold text-slate-800 mb-3">
+                                এয়ারপোর্ট সহায়তা
+                            </h3>
+
+                            <p class="text-slate-600">
+                                আগমন, প্রস্থান এবং ট্রানজিট
+                                প্রক্রিয়ায় বিশেষ সহযোগিতা।
+                            </p>
+
+                        </div>
+
+                        <!-- Service Card -->
+
+                        <div
+                            class="group bg-slate-50 border border-slate-100 rounded-3xl p-7 hover:border-purple-500 hover:shadow-xl transition duration-300">
+
+                            <div class="w-16 h-16 rounded-2xl bg-purple-100 flex items-center justify-center mb-5">
+                                📄
+                            </div>
+
+                            <h3 class="text-xl font-bold text-slate-800 mb-3">
+                                বীমা দাবি সহায়তা
+                            </h3>
+
+                            <p class="text-slate-600">
+                                ক্ষতিপূরণ ও বীমা অর্থ
+                                প্রাপ্তির সম্পূর্ণ সহযোগিতা।
+                            </p>
+
+                        </div>
+
+                        <!-- Service Card -->
+
+                        <div
+                            class="group bg-slate-50 border border-slate-100 rounded-3xl p-7 hover:border-emerald-500 hover:shadow-xl transition duration-300">
+
+                            <div class="w-16 h-16 rounded-2xl bg-emerald-100 flex items-center justify-center mb-5">
+                                👨‍👩‍👧
+                            </div>
+
+                            <h3 class="text-xl font-bold text-slate-800 mb-3">
+                                পরিবার সহায়তা সেবা
+                            </h3>
+
+                            <p class="text-slate-600">
+                                স্ত্রী, সন্তান এবং পরিবারের
+                                সদস্যদের জন্য বিশেষ সহায়তা।
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="py-24 bg-slate-50">
+
+        <div class="max-w-7xl mx-auto px-4">
+
+            <div class="text-center mb-16">
+
+                <span class="inline-flex px-4 py-2 rounded-full bg-green-100 text-green-700 font-medium">
+                    আমাদের বিশেষ কার্যক্রম
+                </span>
+
+                <h2 class="mt-6 text-4xl lg:text-5xl font-bold text-slate-800">
+                    প্রবাসী ও তাদের পরিবারের জন্য
+                    <span class="text-green-600">
+                        আমাদের অঙ্গীকার
+                    </span>
+                </h2>
+
+                <p class="max-w-3xl mx-auto mt-5 text-lg text-slate-600">
+                    প্রবাসীদের বীমা, চিকিৎসা এবং পারিবারিক কল্যাণ নিশ্চিত করতে
+                    আমরা মানবিক ও দায়িত্বশীল সেবা প্রদান করে থাকি।
+                </p>
+
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                <!-- Feature -->
+
+                <div class="bg-white rounded-3xl p-8 shadow-sm hover:shadow-xl transition">
+                    <div class="text-4xl mb-5">📋</div>
+
+                    <h3 class="text-xl font-bold mb-3">
+                        বীমা দাবি নিষ্পত্তিতে সহযোগিতা
+                    </h3>
+
+                    <p class="text-slate-600 leading-relaxed">
+                        প্রবাসীদের বীমা সংক্রান্ত দাবি ও
+                        প্রাপ্য অর্থ দ্রুত এবং সঠিকভাবে
+                        নিষ্পত্তির জন্য সার্বিক সহযোগিতা প্রদান।
+                    </p>
+                </div>
+
+                <!-- Feature -->
+
+                <div class="bg-white rounded-3xl p-8 shadow-sm hover:shadow-xl transition">
+                    <div class="text-4xl mb-5">👨‍👩‍👧</div>
+
+                    <h3 class="text-xl font-bold mb-3">
+                        পরিবারকে বীমার অর্থ বুঝিয়ে দেওয়া
+                    </h3>
+
+                    <p class="text-slate-600 leading-relaxed">
+                        বীমার মেয়াদ শেষে অথবা মৃত্যুর ক্ষেত্রে
+                        প্রাপ্য অর্থ মৃত প্রবাসীর স্ত্রী, সন্তান
+                        বা মনোনীত ব্যক্তির হাতে পৌঁছে দিতে সহায়তা।
+                    </p>
+                </div>
+
+                <!-- Feature -->
+
+                <div class="bg-white rounded-3xl p-8 shadow-sm hover:shadow-xl transition">
+                    <div class="text-4xl mb-5">🏥</div>
+
+                    <h3 class="text-xl font-bold mb-3">
+                        অসুস্থ প্রবাসীর তথ্য সংগ্রহ ও পর্যবেক্ষণ
+                    </h3>
+
+                    <p class="text-slate-600 leading-relaxed">
+                        বিদেশে অসুস্থ প্রবাসীদের অবস্থা সম্পর্কে
+                        নিয়মিত তথ্য সংগ্রহ ও প্রয়োজনীয় সহায়তা।
+                    </p>
+                </div>
+
+                <!-- Feature -->
+
+                <div class="bg-white rounded-3xl p-8 shadow-sm hover:shadow-xl transition">
+                    <div class="text-4xl mb-5">💊</div>
+
+                    <h3 class="text-xl font-bold mb-3">
+                        চিকিৎসা সহায়তা সমন্বয়
+                    </h3>
+
+                    <p class="text-slate-600 leading-relaxed">
+                        সংগৃহীত তথ্যের ভিত্তিতে উন্নত চিকিৎসা
+                        এবং প্রয়োজনীয় স্বাস্থ্যসেবা পেতে সহযোগিতা।
+                    </p>
+                </div>
+
+                <!-- Feature -->
+
+                <div class="bg-white rounded-3xl p-8 shadow-sm hover:shadow-xl transition">
+                    <div class="text-4xl mb-5">🌍</div>
+
+                    <h3 class="text-xl font-bold mb-3">
+                        আন্তর্জাতিক বীমা কোম্পানির সাথে যোগাযোগ
+                    </h3>
+
+                    <p class="text-slate-600 leading-relaxed">
+                        অসুস্থ রোগীকে বিদেশে চিকিৎসা সহায়তা
+                        প্রদানের জন্য সংশ্লিষ্ট বীমা প্রতিষ্ঠানের
+                        সাথে সরাসরি যোগাযোগ ও সমন্বয়।
+                    </p>
+                </div>
+
+                <!-- Feature -->
+
+                <div class="bg-white rounded-3xl p-8 shadow-sm hover:shadow-xl transition">
+                    <div class="text-4xl mb-5">✈️</div>
+
+                    <h3 class="text-xl font-bold mb-3">
+                        মৃতদেহ পরিবহন ও দেশে প্রত্যাবর্তন
+                    </h3>
+
+                    <p class="text-slate-600 leading-relaxed">
+                        বিদেশে মৃত্যুবরণকারী প্রবাসীর মরদেহ
+                        দেশে ফিরিয়ে আনার জন্য প্রয়োজনীয়
+                        সমন্বয় ও কাগজপত্রে সহযোগিতা।
+                    </p>
+                </div>
+
+                <!-- Feature -->
+
+                <div class="bg-white rounded-3xl p-8 shadow-sm hover:shadow-xl transition">
+                    <div class="text-4xl mb-5">🏡</div>
+
+                    <h3 class="text-xl font-bold mb-3">
+                        গ্রামের বাড়ি পর্যন্ত পৌঁছে দেওয়া
+                    </h3>
+
+                    <p class="text-slate-600 leading-relaxed">
+                        মরদেহ দেশে পৌঁছানোর পর নিজ গ্রাম
+                        বা নির্ধারিত ঠিকানায় পৌঁছে দেওয়ার
+                        ব্যবস্থা করতে সহায়তা।
+                    </p>
+                </div>
+
+                <!-- Feature -->
+
+                <div class="bg-white rounded-3xl p-8 shadow-sm hover:shadow-xl transition">
+                    <div class="text-4xl mb-5">💰</div>
+
+                    <h3 class="text-xl font-bold mb-3">
+                        আর্থিক সহায়তা
+                    </h3>
+
+                    <p class="text-slate-600 leading-relaxed">
+                        বিশেষ পরিস্থিতিতে ক্ষতিগ্রস্ত পরিবারকে
+                        মানবিক ও আর্থিক সহযোগিতা প্রদান।
+                    </p>
+                </div>
+
+                <!-- Feature -->
+
+                <div class="bg-white rounded-3xl p-8 shadow-sm hover:shadow-xl transition">
+                    <div class="text-4xl mb-5">📢</div>
+
+                    <h3 class="text-xl font-bold mb-3">
+                        বীমা সচেতনতা ও তথ্য প্রদান
+                    </h3>
+
+                    <p class="text-slate-600 leading-relaxed">
+                        প্রবাসীদের বীমা সংক্রান্ত যাবতীয় তথ্য,
+                        সুবিধা ও দাবি প্রক্রিয়া সম্পর্কে সচেতন করা।
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- PROCESS -->
+
+    <!-- <section class="py-24 bg-slate-100">
+
+        <div class="container mx-auto px-6">
+
+            <h2 class="text-4xl font-bold text-center mb-16">
+                আমরা কীভাবে সহায়তা করি
+            </h2>
+
+            <div class="grid md:grid-cols-3 lg:grid-cols-6 gap-6">
+
+                <div class="bg-white p-6 rounded-xl text-center">
+                    অভিযোগ গ্রহণ
+                </div>
+
+                <div class="bg-white p-6 rounded-xl text-center">
+                    তথ্য যাচাই
+                </div>
+
+                <div class="bg-white p-6 rounded-xl text-center">
+                    আন্তর্জাতিক যোগাযোগ
+                </div>
+
+                <div class="bg-white p-6 rounded-xl text-center">
+                    কাগজপত্র প্রস্তুতি
+                </div>
+
+                <div class="bg-white p-6 rounded-xl text-center">
+                    ক্ষতিপূরণ প্রক্রিয়া
+                </div>
+
+                <div class="bg-white p-6 rounded-xl text-center">
+                    পরিবারকে সহায়তা
+                </div>
+
+            </div>
+
+        </div>
+
+    </section> -->
+
+    <!-- STATS -->
+
+    <!-- <section class="bg-blue-950 text-white py-24">
+
+        <div class="container mx-auto px-6">
+
+            <div class="grid md:grid-cols-4 gap-10 text-center">
+
+                <div>
+                    <h3 class="text-5xl font-bold">
+                        ৫০০০+
+                    </h3>
+                    <p class="mt-3">
+                        সেবা প্রাপ্ত পরিবার
+                    </p>
+                </div>
+
+                <div>
+                    <h3 class="text-5xl font-bold">
+                        ১০০০+
+                    </h3>
+                    <p class="mt-3">
+                        বীমা সহায়তা
+                    </p>
+                </div>
+
+                <div>
+                    <h3 class="text-5xl font-bold">
+                        ২৫+
+                    </h3>
+                    <p class="mt-3">
+                        দেশে নেটওয়ার্ক
+                    </p>
+                </div>
+
+                <div>
+                    <h3 class="text-5xl font-bold">
+                        ২৪/৭
+                    </h3>
+                    <p class="mt-3">
+                        জরুরি সাপোর্ট
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section> -->
+
+    <!-- CTA -->
+
+    <!-- <section class="py-24">
+
+        <div class="container mx-auto px-6">
+
+            <div class="bg-green-700 text-white rounded-3xl p-16 text-center">
+
+                <h2 class="text-4xl font-bold mb-6">
+                    জরুরি সহায়তা প্রয়োজন?
+                </h2>
+
+                <p class="text-xl mb-8">
+                    আমাদের বিশেষজ্ঞ টিম ২৪ ঘণ্টা আপনার পাশে আছে।
+                </p>
+
+                <button class="bg-white text-green-700 px-10 py-4 rounded-lg font-semibold">
+                    এখনই যোগাযোগ করুন
+                </button>
+
+            </div>
+
+        </div>
+
+    </section> -->
+
+    <!-- FOOTER -->
+
+    <footer class="bg-slate-950 text-slate-300">
+
+        <!-- Main Footer -->
+
+        <div class="max-w-7xl mx-auto px-4 py-20">
+
+            <div class="grid lg:grid-cols-12 gap-10">
+
+                <!-- Company Info -->
+
+                <div class="lg:col-span-4">
+
+                    <!-- Logo -->
+                    <div class="flex items-center gap-3 mb-6">
+
+                        <img src="images/logo.png" alt="Al Insaf" class="h-14 w-auto">
+
+                        <div>
+                            <h3 class="text-white text-xl font-bold">
+                                Al Insaf
+                            </h3>
+
+                            <p class="text-sm text-slate-400">
+                                Insurtech Co. Ltd.
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <p class="leading-8 text-slate-400">
+                        প্রবাসী ও তাদের পরিবারের কল্যাণে নিবেদিত একটি প্রতিষ্ঠান।
+                        বীমা সহায়তা, চিকিৎসা সমন্বয়, মৃতদেহ দেশে প্রত্যাবর্তন,
+                        ক্ষতিপূরণ নিষ্পত্তি এবং জরুরি সহায়তা প্রদানে আমরা
+                        প্রতিশ্রুতিবদ্ধ।
+                    </p>
+
+                    <!-- Social Links -->
+
+                    <!-- <div class="flex gap-4 mt-8">
+
+                        <a href="#"
+                            class="w-11 h-11 bg-slate-800 hover:bg-green-600 rounded-xl flex items-center justify-center transition">
+                            FB
+                        </a>
+
+                        <a href="#"
+                            class="w-11 h-11 bg-slate-800 hover:bg-green-600 rounded-xl flex items-center justify-center transition">
+                            IN
+                        </a>
+
+                        <a href="#"
+                            class="w-11 h-11 bg-slate-800 hover:bg-green-600 rounded-xl flex items-center justify-center transition">
+                            YT
+                        </a>
+
+                    </div> -->
+
+                </div>
+
+                <!-- Quick Links -->
+
+                <div class="lg:col-span-2">
+
+                    <h3 class="text-white font-bold text-lg mb-6">
+                        দ্রুত লিংক
+                    </h3>
+
+                    <ul class="space-y-4">
+
+                        <li>
+                            <a href="index.html" class="hover:text-green-400 transition">
+                                হোম
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="aboutus.html" class="hover:text-green-400 transition">
+                                আমাদের সম্পর্কে
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="board.html" class="hover:text-green-400 transition">
+                                ট্রাস্টি বোর্ড
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="welfare.html" class="hover:text-green-400 transition">
+                                কল্যাণমূলক কার্যক্রম
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="contact.html" class="hover:text-green-400 transition">
+                                যোগাযোগ
+                            </a>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+                <!-- Services -->
+
+                <div class="lg:col-span-3">
+
+                    <h3 class="text-white font-bold text-lg mb-6">
+                        আমাদের সেবাসমূহ
+                    </h3>
+
+                    <ul class="space-y-4">
+
+                        <li>✓ ট্রাভেল ইনস্যুরেন্স</li>
+
+                        <li>✓ মেডিকেল সহায়তা</li>
+
+                        <li>✓ অ্যাম্বুলেন্স সেবা</li>
+
+                        <li>✓ মৃতদেহ দেশে প্রত্যাবর্তন</li>
+
+                        <li>✓ বীমা দাবি নিষ্পত্তি</li>
+
+                        <li>✓ পরিবার সহায়তা সেবা</li>
+
+                    </ul>
+
+                </div>
+
+                <!-- Contact -->
+
+                <div class="lg:col-span-3">
+
+                    <h3 class="text-white font-bold text-lg mb-6">
+                        যোগাযোগ
+                    </h3>
+
+                    <div class="space-y-5">
+
+                        <div>
+                            <h4 class="text-green-400 text-sm mb-1">
+                                অফিস ঠিকানা
+                            </h4>
+
+                            <p class="text-slate-400">
+                                305, T&T Colony,<br>
+                                Motijheel, Dhaka-1000
+                            </p>
+                        </div>
+
+                        <div>
+                            <h4 class="text-green-400 text-sm mb-1">
+                                চেয়ারম্যান
+                            </h4>
+
+                            <p>+8801718864038</p>
+                        </div>
+
+                        <div>
+                            <h4 class="text-green-400 text-sm mb-1">
+                                Deputy Managing Director
+                            </h4>
+
+                            <p>+8801607027291</p>
+                        </div>
+
+                        <div>
+                            <h4 class="text-green-400 text-sm mb-1">
+                                CEO
+                            </h4>
+
+                            <p>+8801767442551</p>
+                        </div>
+
+                        <div>
+                            <h4 class="text-green-400 text-sm mb-1">
+                                Email
+                            </h4>
+
+                            <p>
+                                alinsafinsurtech@gmail.com
+                            </p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Emergency Section -->
+
+        <!-- <div class="border-t border-slate-800">
+
+            <div class="max-w-7xl mx-auto px-4 py-8">
+
+                <div class="flex flex-col lg:flex-row items-center justify-between gap-6">
+
+                    <div>
+
+                        <h3 class="text-white text-xl font-bold">
+                            ২৪/৭ জরুরি সহায়তা
+                        </h3>
+
+                        <p class="text-slate-400">
+                            জরুরি পরিস্থিতিতে আমাদের সাথে যোগাযোগ করুন
+                        </p>
+
+                    </div>
+
+                    <a href="tel:+8801718864038"
+                        class="bg-green-600 hover:bg-green-700 px-8 py-4 rounded-xl text-white font-semibold transition">
+
+                        জরুরি হটলাইন
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div> -->
+
+        <!-- Bottom Bar -->
+
+        <div class="border-t border-slate-800">
+
+            <div class="max-w-7xl mx-auto px-4 py-6">
+
+                <div class="flex flex-col md:flex-row justify-between items-center gap-4">
+
+                    <p class="text-sm text-slate-500 text-center md:text-left">
+                        © 2026 Al Insaf Insurtech Co. Ltd. সকল স্বত্ব সংরক্ষিত। কারিগরি সহায়তায়  <a href="https://universe.co" class="text-green-400 hover:underline">Universe Soft Tech</a>
+                    </p>
+
+                    <div class="flex gap-6 text-sm">
+
+                        <a href="#" class="hover:text-green-400 transition">
+                            Privacy Policy
+                        </a>
+
+                        <a href="#" class="hover:text-green-400 transition">
+                            Terms & Conditions
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>
